@@ -1,7 +1,7 @@
-HONEYB SPORTY  V1.2.0
+HONEYB SPORTY  V1.3.0
 Record • Compare • Improve
 
-FIRST BUILD — no sample athlete or competition data is included.
+UPDATE — no sample athlete or competition data is included.
 
 INSTALL / TEST
 1. Extract the ZIP. Keep all files together.
@@ -14,7 +14,7 @@ INSTALL / TEST
 STARTING WORKFLOW
 Profiles > Add athlete. Enter name and DOB. Add competition > enter competition name, host, venue, date, category and pool length. Add participating events (event number, stroke, distance, category, relay or individual, round, heat, lane, start time). Save & add another to create additional events. Open competition > Enter result. Timing example: 01:03.50 or 63.50. Add another heat / round copies event details as a new pending entry. Enter other athletes via Profiles; open the shared meet from Competitions > All competitions, then add their participating events separately.
 
-Timing comparisons use sport, event type, distance, participation, relay size and pool length. Different event/heat/lane numbers do not affect matching. Categories can be filtered in Analysis. Unknown pool length is grouped separately. Relay team timings and splits do not affect individual PBs. Non-finished records are excluded. Masters are editable under Settings. This release focuses on competition records; dedicated practice and target modules are not included.
+Timing comparisons use sport, event type, distance, participation and relay size. Pool size, age category and event/heat/lane numbers do not affect matching. Competition year can be filtered in Analysis. Original pool size and category remain stored with each result. Relay team timings and splits do not affect individual PBs. Non-finished records are excluded. Masters are editable under Settings. This release focuses on competition records; dedicated practice and target modules are not included.
 
 The approved HoneyB Sporty logo and icon are included. No actual iPhone or hosted/offline test was completed in the build environment. JavaScript syntax checks were run. Please test with dummy records before entering real data.
 
@@ -37,3 +37,13 @@ ACTIVATION
 This is signed offline licensing, bound to a random browser installation ID, not a hardware serial number. Clearing browser storage, moving to another browser or changing website address can require reactivation. Offline client-side enforcement is not tamper-proof; no remote revocation or reliable external time validation. HTTPS/localhost and modern WebCrypto support are recommended. Do not put the private license generator in the public repository.
 
 TESTING: Node-based simulated checks for licensing, completion filtering, host filter, winner reference and summary passed. Local file navigation in the test browser was blocked by policy, so full browser/iPhone/offline and actual WhatsApp sharing tests remain pending. Test on the laptop before uploading to GitHub Pages.
+
+V1.3.0 — MOBILE NAVIGATION & COMPARISON UPDATE
+- Tap an event row (including Pending) to go straight to its result entry / stopwatch.
+- Personal bests and trends now combine all pool sizes and age categories, matching sport, stroke, distance and individual/relay configuration. Original pool and category data are retained in results and exports. Mixed-course swimming times are not equivalent official records; this is a combined personal tracking view.
+- Tap a home personal-best card to open Competitions with its stroke and exact event selected, showing best/latest timing, first-to-best improvement, race count and matching event entries. Clear filters returns to the normal list. Stroke and event filters are also available independently.
+- Analysis event options no longer include pool length; competition year replaces category filtering. Original pool/category appear in the history table for reference.
+- Tap Gold, Silver, Bronze or Participation to view only that result list; Show all returns to the overview.
+- Storage key, data schema, signing key, activation and manifest are unchanged. Back up on the existing installed app before uploading. Upload these files into the existing Sporty repository (main/root), retaining the existing CNAME. Do not upload the private generator or any data backups. After deployment, open the existing app online, close and reopen to load the updated service-worker cache. Do not clear site data or uninstall the app.
+
+V1.3.0 TESTING: JavaScript syntax and Node simulated UI/filter checks passed. Local Chromium navigation was blocked by environment policy. Real iPhone and hosted/offline testing remain pending.
