@@ -1,4 +1,4 @@
-HONEYB SPORTY  V1.3.0
+HONEYB SPORTY  V1.3.1
 Record • Compare • Improve
 
 UPDATE — no sample athlete or competition data is included.
@@ -47,3 +47,10 @@ V1.3.0 — MOBILE NAVIGATION & COMPARISON UPDATE
 - Storage key, data schema, signing key, activation and manifest are unchanged. Back up on the existing installed app before uploading. Upload these files into the existing Sporty repository (main/root), retaining the existing CNAME. Do not upload the private generator or any data backups. After deployment, open the existing app online, close and reopen to load the updated service-worker cache. Do not clear site data or uninstall the app.
 
 V1.3.0 TESTING: JavaScript syntax and Node simulated UI/filter checks passed. Local Chromium navigation was blocked by environment policy. Real iPhone and hosted/offline testing remain pending.
+
+V1.3.1 — DASHBOARD PRIORITY UPDATE
+- Athlete summary shows competition count (all meets with athlete entries), events participated (distinct meet, discipline and category; repeated heats/finals counted once; Finished, DNF and DQ counted, Pending/DNS/Withdrawn excluded), and the next upcoming competition date/name.
+- Upcoming competitions including today are above personal bests, ordered by date. Past unfinished results are kept in a separate Pending results section. Fully completed competitions are hidden from the dashboard, retained in history.
+- Existing combined personal-best cards, navigation, backup format, license and storage key unchanged. Service-worker cache version updated.
+
+V1.3.1 TESTING: Node syntax and simulated dashboard checks passed (participation counts, heat/final deduplication, athlete separation, date sorting, pending/complete status, links, personal bests, empty state, and no data mutation). Live iPhone and offline update testing not performed.
