@@ -1,4 +1,4 @@
-HONEYB SPORTY  V1.3.1
+HONEYB SPORTY  V1.3.2
 Record • Compare • Improve
 
 UPDATE — no sample athlete or competition data is included.
@@ -54,3 +54,11 @@ V1.3.1 — DASHBOARD PRIORITY UPDATE
 - Existing combined personal-best cards, navigation, backup format, license and storage key unchanged. Service-worker cache version updated.
 
 V1.3.1 TESTING: Node syntax and simulated dashboard checks passed (participation counts, heat/final deduplication, athlete separation, date sorting, pending/complete status, links, personal bests, empty state, and no data mutation). Live iPhone and offline update testing not performed.
+
+V1.3.2 — RACE-DAY ORDER
+- Upcoming competitions are ordered earliest first, followed by past pending competitions and then completed history (newest first). Existing filters remain.
+- Races awaiting timing appear first in natural event-number order, then saved/closed races. Blank event numbers are last in each group. Same event number uses round, heat, start time and lane as tie-breakers.
+- Saving a timing moves the race into the lower section immediately, even if position/prize is pending. Closed non-finish statuses move there too; all rows remain editable. Dashboard and competition summaries use the same queue order.
+- Storage, license and logos unchanged. Upload to the existing repository; retain CNAME. Back up first; do not clear storage or uninstall.
+
+V1.3.2 TESTING: Node syntax and simulated race queue/render checks passed: numeric order, missing numbers, repeated heats and finals, chronological competition order, move after saved timing, pending awards retained, athlete isolation, and no sorting mutations. Live iPhone and hosted/offline tests not performed.

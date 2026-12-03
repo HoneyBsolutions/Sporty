@@ -9,3 +9,6 @@ button.tap-card{display:block;text-align:left;width:100%;background:#fff;color:v
 
 /* V1.3.1 — next competition and participation summary */
 .next-meet{border-top:1px solid #ffffff30;margin-top:14px;padding-top:12px}.next-meet-link{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:transparent;color:#fff;padding:4px 0 0;min-height:44px;width:100%;overflow-wrap:anywhere}.next-date{font-size:21px;font-weight:800;color:var(--yellow)}.next-meet-link:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}.next-meet>strong{display:block;margin-top:4px}
+
+/* V1.3.2 — race-day queue */
+.race-queue-heading{margin-top:18px}.race-queue-heading h2{margin:0}.race-queue-note{margin:0 0 10px}
