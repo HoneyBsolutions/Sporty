@@ -1,4 +1,4 @@
-HONEYB SPORTY  V1.3.2
+HONEYB SPORTY  V1.3.3
 Record • Compare • Improve
 
 UPDATE — no sample athlete or competition data is included.
@@ -62,3 +62,8 @@ V1.3.2 — RACE-DAY ORDER
 - Storage, license and logos unchanged. Upload to the existing repository; retain CNAME. Back up first; do not clear storage or uninstall.
 
 V1.3.2 TESTING: Node syntax and simulated race queue/render checks passed: numeric order, missing numbers, repeated heats and finals, chronological competition order, move after saved timing, pending awards retained, athlete isolation, and no sorting mutations. Live iPhone and hosted/offline tests not performed.
+
+V1.3.3 — ANALYSIS AND AWARD ICONS
+Analysis sorts most-participated strokes first by default, with alternate event-frequency and stroke/distance sorting. Stroke counts respect year and stroke filters. Distinct competition/discipline/category counts include Finished, DNF and DQ, exclude pending/DNS/withdrawn and combine repeated rounds. Timing charts and CSV still use valid finished timings. Medal and certificate SVGs are inline and offline-ready. Existing award counts/filters, database and license unchanged.
+
+V1.3.3 TESTING: JavaScript syntax and simulated count, sort, filter, award card and database preservation checks passed. Live iPhone testing remains pending.

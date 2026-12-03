@@ -12,3 +12,6 @@ button.tap-card{display:block;text-align:left;width:100%;background:#fff;color:v
 
 /* V1.3.2 — race-day queue */
 .race-queue-heading{margin-top:18px}.race-queue-heading h2{margin:0}.race-queue-note{margin:0 0 10px}
+
+/* V1.3.3 — frequency sorting and award illustrations */
+.stroke-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.stroke-count{display:flex;justify-content:space-between;align-items:center;gap:6px;text-align:left;min-width:0;overflow-wrap:anywhere;font-size:13px}.stroke-count strong{font-size:19px;color:var(--green)}.award-card-top{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0}.award-value{min-width:0}.award-value small{overflow-wrap:anywhere}.award-icon{width:clamp(34px,11vw,60px);height:auto;flex-shrink:0;display:block}.awards-grid .tap-card{padding:12px}.awards-grid .big{line-height:1.2}@media(max-width:340px){.award-icon{width:32px}.awards-grid .tap-card{padding:9px}}
